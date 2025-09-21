@@ -1,0 +1,47 @@
+{
+  "name": "fenshi-clothing-website",
+  "version": "1.0.0",
+  "description": "A modern, responsive e-commerce website for Fenshi Clothing brand",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server .",
+    "build": "echo 'Build completed - static site ready for deployment'",
+    "test": "echo 'No tests specified'",
+    "lint": "echo 'No linting configured'"
+  },
+  "keywords": [
+    "e-commerce",
+    "clothing",
+    "fashion",
+    "responsive",
+    "website",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Fenshi Clothing",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/fenshi-clothing.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/fenshi-clothing/issues"
+  },
+  "homepage": "https://github.com/yourusername/fenshi-clothing#readme",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  },
+  "dependencies": {},
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}
